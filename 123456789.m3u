@@ -14,7 +14,7 @@ http://38.247.134.19:80/live/92370341211/30082393260/266158
 #EXTINF:-1 tvg-logo="https://explouddev.com/maxnettv/logos/mntv_futura0001.png" group-title="ABERTOS",Futura (Opção 01(CDN))
 http://dns.explouddev.com:80/live/360121095/Q360z4362q/159.m3u8
 #EXTINF:-1 tvg-logo="https://explouddev.com/maxnettv/logos/mntv_globo0001.png" group-title="ABERTOS",Globo (Globo BA(CDN))
-http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
+http://dns.explouddev.com:80/360121095/Q360z4362q/2423.m3u8
 #EXTINF:-1 tvg-logo="https://explouddev.com/maxnettv/logos/mntv_globo0001.png" group-title="ABERTOS",Globo (Globo SP(CDN))
 http://dns.explouddev.com:80/live/360121095/Q360z4362q/289881.m3u8
 #EXTINF:-1 tvg-logo="https://explouddev.com/maxnettv/logos/mntv_globo0001.png" group-title="ABERTOS",Globo (Globo RJ(CDN))
