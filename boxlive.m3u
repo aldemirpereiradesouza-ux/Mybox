@@ -1,34 +1,214 @@
 #EXTM3U
-# gerado em 09/12/2026 - canais online com o nó correto (gN)
-# formato: https://live.lixe.net/hls/<no>/<tvg-name>/index.m3u8
+# todos.m3u — 446 canais (online e offline)
+# online: nó correto descoberto agora; offline: último nó conhecido
 
-# ===== 24h e Eventos (13) =====
-#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL 6 TV" group-title="24h e Eventos",A FAZENDA 18 SINAL 6
-https://live.lixe.net/hls/g7/A%20FAZENDA%2018%20SINAL%206%20TV/index.m3u8
-#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL MOSAICO TV" group-title="24h e Eventos",A FAZENDA 18 SINAL MOSAICO
-https://live.lixe.net/hls/g7/A%20FAZENDA%2018%20SINAL%20MOSAICO%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Dragon Ball Super TV" group-title="24h e Eventos",Dragon Ball Super
-https://live.lixe.net/hls/g8/Dragon%20Ball%20Super%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Dragon Ball TV" group-title="24h e Eventos",Dragon Ball
-https://live.lixe.net/hls/g8/Dragon%20Ball%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Dragon Ball Z TV" group-title="24h e Eventos",Dragon Ball Z
-https://live.lixe.net/hls/g8/Dragon%20Ball%20Z%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Game of Thrones TV" group-title="24h e Eventos",Game of Thrones
-https://live.lixe.net/hls/g1/Game%20of%20Thrones%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Harry Potter TV" group-title="24h e Eventos",Harry Potter
-https://live.lixe.net/hls/g4/Harry%20Potter%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TOP MOVIES 2025 TV" group-title="24h e Eventos",TOP MOVIES 2025
-https://live.lixe.net/hls/g8/TOP%20MOVIES%202025%20TV/index.m3u8
-#EXTINF:-1 tvg-name="The Fast and the Furious TV" group-title="24h e Eventos",The Fast and the Furious
-https://live.lixe.net/hls/g7/The%20Fast%20and%20the%20Furious%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Todas as Flores TV" group-title="24h e Eventos",Todas as Flores
-https://live.lixe.net/hls/g7/Todas%20as%20Flores%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Velozes Furiosos TV" group-title="24h e Eventos",Velozes Furiosos
-https://live.lixe.net/hls/g4/Velozes%20Furiosos%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Vikings TV" group-title="24h e Eventos",Vikings
-https://live.lixe.net/hls/g4/Vikings%20TV/index.m3u8
-#EXTINF:-1 tvg-name="WINNERS OF OSCAR TV" group-title="24h e Eventos",WINNERS OF OSCAR
-https://live.lixe.net/hls/g4/WINNERS%20OF%20OSCAR%20TV/index.m3u8
+# ===== Globo (63) =====
+#EXTINF:-1 tvg-name="EPTV Campinas TV" group-title="Globo",EPTV Campinas
+https://live.lixe.net/hls/g8/EPTV%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-name="EPTV Central TV" group-title="Globo",EPTV Central
+https://live.lixe.net/hls/g8/EPTV%20Central%20TV/index.m3u8
+#EXTINF:-1 tvg-name="EPTV Ribeirao TV" group-title="Globo",EPTV Ribeirao
+https://live.lixe.net/hls/g8/EPTV%20Ribeirao%20TV/index.m3u8
+#EXTINF:-1 tvg-name="EPTV Sul de Minas TV" group-title="Globo",EPTV Sul de Minas
+https://live.lixe.net/hls/g8/EPTV%20Sul%20de%20Minas%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO Brasilia TV" group-title="Globo",GLOBO Brasilia
+https://live.lixe.net/hls/g4/GLOBO%20Brasilia%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO EPTV HD CAMPINAS TV" group-title="Globo",GLOBO EPTV HD CAMPINAS
+https://live.lixe.net/hls/g4/GLOBO%20EPTV%20HD%20CAMPINAS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO MINAS HD TV" group-title="Globo",GLOBO MINAS (HD)
+https://live.lixe.net/hls/g1/GLOBO%20MINAS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO MINAS HD+ TV" group-title="Globo",GLOBO MINAS (HD+)
+https://live.lixe.net/hls/g1/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO MINAS UHD TV" group-title="Globo",GLOBO MINAS (UHD)
+https://live.lixe.net/hls/g4/GLOBO%20MINAS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO NATAL HD TV" group-title="Globo",GLOBO NATAL (HD)
+https://live.lixe.net/hls/g4/GLOBO%20NATAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO Nordeste TV" group-title="Globo",GLOBO Nordeste
+https://live.lixe.net/hls/g4/GLOBO%20Nordeste%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO PR HD TV" group-title="Globo",GLOBO PR (HD)
+https://live.lixe.net/hls/g3/GLOBO%20PR%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO RECIFE TV" group-title="Globo",GLOBO RECIFE
+https://live.lixe.net/hls/g1/GLOBO%20RECIFE%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO RJ HD TV" group-title="Globo",GLOBO RJ (HD)
+https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO RJ HD+ TV" group-title="Globo",GLOBO RJ (HD+)
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO RJ UHD TV" group-title="Globo",GLOBO RJ (UHD)
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO RS HD TV" group-title="Globo",GLOBO RS (HD)
+https://live.lixe.net/hls/g3/GLOBO%20RS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO SP HD TV" group-title="Globo",GLOBO SP (HD)
+https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO SP HD+ TV" group-title="Globo",GLOBO SP (HD+)
+https://live.lixe.net/hls/g7/GLOBO%20SP%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO SP UHD TV" group-title="Globo",GLOBO SP (UHD)
+https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO TV ANHANGUERA GOIANIA HD TV" group-title="Globo",GLOBO TV ANHANGUERA GOIANIA (HD)
+https://live.lixe.net/hls/g3/GLOBO%20TV%20ANHANGUERA%20GOIANIA%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globo EPTV Varginha TV" group-title="Globo",Globo EPTV Varginha
+https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globo Rede Amazônica Manaus TV" group-title="Globo",Globo Rede Amazônica Manaus
+https://live.lixe.net/hls/g7/Globo%20Rede%20Amaz%C3%B4nica%20Manaus%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globo Sorocaba TV" group-title="Globo",Globo Sorocaba
+https://live.lixe.net/hls/g5/Globo%20Sorocaba%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globo TV Gazeta Vitoria TV" group-title="Globo",Globo TV Gazeta Vitoria
+https://live.lixe.net/hls/g7/Globo%20TV%20Gazeta%20Vitoria%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globo TV Oeste TV" group-title="Globo",Globo TV Oeste
+https://live.lixe.net/hls/g4/Globo%20TV%20Oeste%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globo TV TRIBUNA SANTOS TV" group-title="Globo",Globo TV TRIBUNA SANTOS
+https://live.lixe.net/hls/g2/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globo TV Verdes Mares Fortaleza HD TV" group-title="Globo",Globo TV Verdes Mares Fortaleza (HD)
+https://live.lixe.net/hls/g5/Globo%20TV%20Verdes%20Mares%20Fortaleza%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="INTERTV COSTA BRANCA TV" group-title="Globo",INTERTV COSTA BRANCA
+https://live.lixe.net/hls/g4/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Inter TV Alto Litoral TV" group-title="Globo",Inter TV Alto Litoral
+https://live.lixe.net/hls/g4/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8
+#EXTINF:-1 tvg-name="InterTV Cabugi TV" group-title="Globo",InterTV Cabugi
+https://live.lixe.net/hls/g4/InterTV%20Cabugi%20TV/index.m3u8
+#EXTINF:-1 tvg-name="InterTV Serra Mar TV" group-title="Globo",InterTV Serra Mar
+https://live.lixe.net/hls/g5/InterTV%20Serra%20Mar%20TV/index.m3u8
+#EXTINF:-1 tvg-name="InterTv Grande Minas TV" group-title="Globo",InterTv Grande Minas
+https://live.lixe.net/hls/g4/InterTv%20Grande%20Minas%20TV/index.m3u8
+#EXTINF:-1 tvg-name="NSC TV Chapeco TV" group-title="Globo",NSC TV Chapeco
+https://live.lixe.net/hls/g1/NSC%20TV%20Chapeco%20TV/index.m3u8
+#EXTINF:-1 tvg-name="NSC TV FLORIANOPOLIS HD TV" group-title="Globo",NSC TV FLORIANOPOLIS (HD)
+https://live.lixe.net/hls/g4/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="NSC TV TV" group-title="Globo",NSC TV
+https://live.lixe.net/hls/g1/NSC%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RBS HD TV" group-title="Globo",RBS (HD)
+https://live.lixe.net/hls/g2/RBS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RPC Curitiba HD TV" group-title="Globo",RPC Curitiba (HD)
+https://live.lixe.net/hls/g2/RPC%20Curitiba%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RPC Curitiba HD+ TV" group-title="Globo",RPC Curitiba (HD+)
+https://live.lixe.net/hls/g2/RPC%20Curitiba%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RPC Curitiba UHD TV" group-title="Globo",RPC Curitiba (UHD)
+https://live.lixe.net/hls/g7/RPC%20Curitiba%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RPC Foz do Iguaçu TV" group-title="Globo",RPC Foz do Iguaçu
+https://live.lixe.net/hls/g8/RPC%20Foz%20do%20Igua%C3%A7u%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RPC Ponta Grossa TV" group-title="Globo",RPC Ponta Grossa
+https://live.lixe.net/hls/g8/RPC%20Ponta%20Grossa%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV ANHANGUERA PALMAS TV" group-title="Globo",TV ANHANGUERA PALMAS
+https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Anhanguera TV" group-title="Globo",TV Anhanguera
+https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Asa Branca de Alagoas TV" group-title="Globo",TV Asa Branca de Alagoas
+https://live.lixe.net/hls/g8/TV%20Asa%20Branca%20de%20Alagoas%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Asa Branca de Pernambuco TV" group-title="Globo",TV Asa Branca de Pernambuco
+https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Pernambuco%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV BAHIA HD TV" group-title="Globo",TV BAHIA (HD)
+https://live.lixe.net/hls/g8/TV%20BAHIA%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV BAHIA HD+ TV" group-title="Globo",TV BAHIA (HD+)
+https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV CENTRO AMERICA CUIABA TV" group-title="Globo",TV CENTRO AMERICA CUIABA
+https://live.lixe.net/hls/g7/TV%20CENTRO%20AMERICA%20CUIABA%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Cabo Branco TV" group-title="Globo",TV Cabo Branco
+https://live.lixe.net/hls/g3/TV%20Cabo%20Branco%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Diario HD TV" group-title="Globo",TV Diario (HD)
+https://live.lixe.net/hls/g6/TV%20Diario%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Diario HD+ TV" group-title="Globo",TV Diario (HD+)
+https://live.lixe.net/hls/g8/TV%20Diario%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV GLOBO PERNAMBUCO HD TV" group-title="Globo",TV GLOBO PERNAMBUCO (HD)
+https://live.lixe.net/hls/g5/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Liberal Belem TV" group-title="Globo",TV Liberal Belem
+https://live.lixe.net/hls/g6/TV%20Liberal%20Belem%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV MORENA CAMPO GRANDE TV" group-title="Globo",TV MORENA CAMPO GRANDE
+https://live.lixe.net/hls/g6/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Morena TV" group-title="Globo",TV Morena
+https://live.lixe.net/hls/g6/TV%20Morena%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV PONTA NEGRA HD TV" group-title="Globo",TV PONTA NEGRA (HD)
+https://live.lixe.net/hls/g5/TV%20PONTA%20NEGRA%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV SERRA DOURADA HD TV" group-title="Globo",TV SERRA DOURADA (HD)
+https://live.lixe.net/hls/g3/TV%20SERRA%20DOURADA%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV SUDOESTE TV" group-title="Globo",TV SUDOESTE
+https://live.lixe.net/hls/g3/TV%20SUDOESTE%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Sergipe TV" group-title="Globo",TV Sergipe
+https://live.lixe.net/hls/g3/TV%20Sergipe%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV TEM BAURU TV" group-title="Globo",TV TEM BAURU
+https://live.lixe.net/hls/g3/TV%20TEM%20BAURU%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV VANGUARDA TV" group-title="Globo",TV VANGUARDA
+https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Verdes Mares TV" group-title="Globo",TV Verdes Mares
+https://live.lixe.net/hls/g3/TV%20Verdes%20Mares%20TV/index.m3u8
+
+# ===== SBT (17) =====
+#EXTINF:-1 tvg-name="SBT BELEM TV" group-title="SBT",SBT BELEM
+https://live.lixe.net/hls/g8/SBT%20BELEM%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT Brasilia HD TV" group-title="SBT",SBT Brasilia (HD)
+https://live.lixe.net/hls/g8/SBT%20Brasilia%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT Campinas TV" group-title="SBT",SBT Campinas
+https://live.lixe.net/hls/g8/SBT%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT HD TV" group-title="SBT",SBT (HD)
+https://live.lixe.net/hls/g8/SBT%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT HD+ TV" group-title="SBT",SBT (HD+)
+https://live.lixe.net/hls/g8/SBT%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT Interior TV" group-title="SBT",SBT Interior
+https://live.lixe.net/hls/g8/SBT%20Interior%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT Nordeste TV" group-title="SBT",SBT Nordeste
+https://live.lixe.net/hls/g7/SBT%20Nordeste%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT Ponta Verde TV" group-title="SBT",SBT Ponta Verde
+https://live.lixe.net/hls/g3/SBT%20Ponta%20Verde%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT RJ TV" group-title="SBT",SBT RJ
+https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT RS TV" group-title="SBT",SBT RS
+https://live.lixe.net/hls/g3/SBT%20RS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT TV Alterosa Leste TV" group-title="SBT",SBT TV Alterosa Leste
+https://live.lixe.net/hls/g3/SBT%20TV%20Alterosa%20Leste%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT TV Jornal TV" group-title="SBT",SBT TV Jornal
+https://live.lixe.net/hls/g3/SBT%20TV%20Jornal%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT TV NORTE TV" group-title="SBT",SBT TV NORTE
+https://live.lixe.net/hls/g7/SBT%20TV%20NORTE%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT UHD TV" group-title="SBT",SBT (UHD)
+https://live.lixe.net/hls/g7/SBT%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV ALTEROSA INTERIOR TV" group-title="SBT",TV ALTEROSA INTERIOR
+https://live.lixe.net/hls/g3/TV%20ALTEROSA%20INTERIOR%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV ARATU TV" group-title="SBT",TV ARATU
+https://live.lixe.net/hls/g3/TV%20ARATU%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV JANGADEIRO HD TV" group-title="SBT",TV JANGADEIRO (HD)
+https://live.lixe.net/hls/g7/TV%20JANGADEIRO%20HD%20TV/index.m3u8
+
+# ===== Record (21) =====
+#EXTINF:-1 tvg-name="RECORD BAHIA TV" group-title="Record",RECORD BAHIA
+https://live.lixe.net/hls/g1/RECORD%20BAHIA%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RECORD BELEM TV" group-title="Record",RECORD BELEM
+https://live.lixe.net/hls/g1/RECORD%20BELEM%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RECORD BH TV" group-title="Record",RECORD BH
+https://live.lixe.net/hls/g2/RECORD%20BH%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RECORD MANAUS TV" group-title="Record",RECORD MANAUS
+https://live.lixe.net/hls/g5/RECORD%20MANAUS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RECORD NACIONAL TV" group-title="Record",RECORD NACIONAL
+https://live.lixe.net/hls/g5/RECORD%20NACIONAL%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RECORD TV RIC HD TV" group-title="Record",RECORD TV RIC (HD)
+https://live.lixe.net/hls/g2/RECORD%20TV%20RIC%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RECORD TV RIC UHD TV" group-title="Record",RECORD TV RIC (UHD)
+https://live.lixe.net/hls/g2/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record Campinas TV" group-title="Record",Record Campinas
+https://live.lixe.net/hls/g3/Record%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record Guararapes TV" group-title="Record",Record Guararapes
+https://live.lixe.net/hls/g3/Record%20Guararapes%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record HD TV" group-title="Record",Record (HD)
+https://live.lixe.net/hls/g5/Record%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record HD+ TV" group-title="Record",Record (HD+)
+https://live.lixe.net/hls/g5/Record%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record Litoral e Vale TV" group-title="Record",Record Litoral e Vale
+https://live.lixe.net/hls/g5/Record%20Litoral%20e%20Vale%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record TV Atalaia TV" group-title="Record",Record TV Atalaia
+https://live.lixe.net/hls/g5/Record%20TV%20Atalaia%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record TV Cidade Fortaleza HD TV" group-title="Record",Record TV Cidade Fortaleza (HD)
+https://live.lixe.net/hls/g5/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record TV ITAPOAN TV" group-title="Record",Record TV ITAPOAN
+https://live.lixe.net/hls/g2/Record%20TV%20ITAPOAN%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record TV RIO TV" group-title="Record",Record TV RIO
+https://live.lixe.net/hls/g2/Record%20TV%20RIO%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record TV RS TV" group-title="Record",Record TV RS
+https://live.lixe.net/hls/g1/Record%20TV%20RS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record TV SP TV" group-title="Record",Record TV SP
+https://live.lixe.net/hls/g5/Record%20TV%20SP%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record UHD TV" group-title="Record",Record (UHD)
+https://live.lixe.net/hls/g5/Record%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Record Minas TV" group-title="Record",TV Record Minas
+https://live.lixe.net/hls/g7/TV%20Record%20Minas%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV TROPICAL HD TV" group-title="Record",TV TROPICAL (HD)
+https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8
 
 # ===== Band (13) =====
 #EXTINF:-1 tvg-name="BAND BAHIA TV" group-title="Band",BAND BAHIA
@@ -58,7 +238,143 @@ https://live.lixe.net/hls/g8/Band%20MG%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Band Pres. Prudente TV" group-title="Band",Band Pres. Prudente
 https://live.lixe.net/hls/g5/Band%20Pres.%20Prudente%20TV/index.m3u8
 
-# ===== Esportes (42) =====
+# ===== Redes (12) =====
+#EXTINF:-1 tvg-name="REDE AMAZONICA RIO BRANCO TV" group-title="Redes",REDE AMAZONICA RIO BRANCO
+https://live.lixe.net/hls/g5/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
+#EXTINF:-1 tvg-name="REDE FAMILIA TV" group-title="Redes",REDE FAMILIA
+https://live.lixe.net/hls/g5/REDE%20FAMILIA%20TV/index.m3u8
+#EXTINF:-1 tvg-name="REDE MINAS TV" group-title="Redes",REDE MINAS
+https://live.lixe.net/hls/g5/REDE%20MINAS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede Amazônica Porto Velho TV" group-title="Redes",Rede Amazônica Porto Velho
+https://live.lixe.net/hls/g5/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede Brasil HD TV" group-title="Redes",Rede Brasil (HD)
+https://live.lixe.net/hls/g5/Rede%20Brasil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede Super TV" group-title="Redes",Rede Super
+https://live.lixe.net/hls/g5/Rede%20Super%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede TV! HD TV" group-title="Redes",Rede TV! (HD)
+https://live.lixe.net/hls/g2/Rede%20TV%21%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede TV! HD+ TV" group-title="Redes",Rede TV! (HD+)
+https://live.lixe.net/hls/g2/Rede%20TV%21%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede TV! UHD TV" group-title="Redes",Rede TV! (UHD)
+https://live.lixe.net/hls/g5/Rede%20TV%21%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede Vida HD TV" group-title="Redes",Rede Vida (HD)
+https://live.lixe.net/hls/g1/Rede%20Vida%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rede Vida HD+ TV" group-title="Redes",Rede Vida (HD+)
+https://live.lixe.net/hls/g1/Rede%20Vida%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Rede Gospel TV" group-title="Redes",TV Rede Gospel
+https://live.lixe.net/hls/g5/TV%20Rede%20Gospel%20TV/index.m3u8
+
+# ===== TV Aberta / Regional (35) =====
+#EXTINF:-1 tvg-name="A&E TV" group-title="TV Aberta / Regional",A&E
+https://live.lixe.net/hls/g2/A%26E%20TV/index.m3u8
+#EXTINF:-1 tvg-name="A&E+ TV" group-title="TV Aberta / Regional",A&E+
+https://live.lixe.net/hls/g4/A%26E%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Arte 1 HD TV" group-title="TV Aberta / Regional",Arte 1 (HD)
+https://live.lixe.net/hls/g8/Arte%201%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Benfica TV PT TV" group-title="TV Aberta / Regional",Benfica TV PT
+https://live.lixe.net/hls/g3/Benfica%20TV%20PT%20TV/index.m3u8
+#EXTINF:-1 tvg-name="CNBC Brasil HD TV" group-title="TV Aberta / Regional",CNBC Brasil (HD)
+https://live.lixe.net/hls/g3/CNBC%20Brasil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="CNBC Brasil UHD TV" group-title="TV Aberta / Regional",CNBC Brasil (UHD)
+https://live.lixe.net/hls/g8/CNBC%20Brasil%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Canal Educacao TV" group-title="TV Aberta / Regional",Canal Educacao
+https://live.lixe.net/hls/g3/Canal%20Educacao%20TV/index.m3u8
+#EXTINF:-1 tvg-name="CazeTV 2 TV" group-title="TV Aberta / Regional",CazeTV 2
+https://live.lixe.net/hls/g3/CazeTV%202%20TV/index.m3u8
+#EXTINF:-1 tvg-name="CazeTV 3 TV" group-title="TV Aberta / Regional",CazeTV 3
+https://live.lixe.net/hls/g3/CazeTV%203%20TV/index.m3u8
+#EXTINF:-1 tvg-name="DOG HD TV" group-title="TV Aberta / Regional",DOG (HD)
+https://live.lixe.net/hls/g1/DOG%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="E! TV" group-title="TV Aberta / Regional",E!
+https://live.lixe.net/hls/g2/E%21%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Esports HD TV" group-title="TV Aberta / Regional",Esports (HD)
+https://live.lixe.net/hls/g2/Esports%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="IMPD TV TV" group-title="TV Aberta / Regional",IMPD TV
+https://live.lixe.net/hls/g4/IMPD%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-name="LIFE TIME TV" group-title="TV Aberta / Regional",LIFE TIME
+https://live.lixe.net/hls/g5/LIFE%20TIME%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Paramount+ 1 TV" group-title="TV Aberta / Regional",Paramount+ 1
+https://live.lixe.net/hls/g1/Paramount%2B%201%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Paramount+ 2 TV" group-title="TV Aberta / Regional",Paramount+ 2
+https://live.lixe.net/hls/g1/Paramount%2B%202%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Paramount+ 3 TV" group-title="TV Aberta / Regional",Paramount+ 3
+https://live.lixe.net/hls/g4/Paramount%2B%203%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Paramount+ 4 TV" group-title="TV Aberta / Regional",Paramount+ 4
+https://live.lixe.net/hls/g1/Paramount%2B%204%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Paramount+ 5 TV" group-title="TV Aberta / Regional",Paramount+ 5
+https://live.lixe.net/hls/g1/Paramount%2B%205%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Porto Canal PT TV" group-title="TV Aberta / Regional",Porto Canal PT
+https://live.lixe.net/hls/g1/Porto%20Canal%20PT%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RBI TV" group-title="TV Aberta / Regional",RBI
+https://live.lixe.net/hls/g2/RBI%20TV/index.m3u8
+#EXTINF:-1 tvg-name="RTP 1 PT TV" group-title="TV Aberta / Regional",RTP 1 PT
+https://live.lixe.net/hls/g8/RTP%201%20PT%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SporTV2 HD TV" group-title="TV Aberta / Regional",SporTV2 (HD)
+https://live.lixe.net/hls/g7/SporTV2%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SporTV2 HD+ TV" group-title="TV Aberta / Regional",SporTV2 (HD+)
+https://live.lixe.net/hls/g7/SporTV2%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SporTV2 UHD TV" group-title="TV Aberta / Regional",SporTV2 (UHD)
+https://live.lixe.net/hls/g7/SporTV2%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SporTV3 HD+ TV" group-title="TV Aberta / Regional",SporTV3 (HD+)
+https://live.lixe.net/hls/g5/SporTV3%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SporTV3 TV" group-title="TV Aberta / Regional",SporTV3
+https://live.lixe.net/hls/g5/SporTV3%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SporTV3 UHD TV" group-title="TV Aberta / Regional",SporTV3 (UHD)
+https://live.lixe.net/hls/g2/SporTV3%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Alterosa Varginha TV" group-title="TV Aberta / Regional",TV Alterosa Varginha
+https://live.lixe.net/hls/g3/TV%20Alterosa%20Varginha%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Centro América TV" group-title="TV Aberta / Regional",TV Centro América
+https://live.lixe.net/hls/g3/TV%20Centro%20Am%C3%A9rica%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Climatempo TV" group-title="TV Aberta / Regional",TV Climatempo
+https://live.lixe.net/hls/g8/TV%20Climatempo%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV EVANGELIZAR TV" group-title="TV Aberta / Regional",TV EVANGELIZAR
+https://live.lixe.net/hls/g7/TV%20EVANGELIZAR%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Guararapes HD TV" group-title="TV Aberta / Regional",TV Guararapes (HD)
+https://live.lixe.net/hls/g7/TV%20Guararapes%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TVI PT TV" group-title="TV Aberta / Regional",TVI PT
+https://live.lixe.net/hls/g7/TVI%20PT%20TV/index.m3u8
+#EXTINF:-1 tvg-name="VIVO 9 TV" group-title="TV Aberta / Regional",VIVO 9
+https://live.lixe.net/hls/g7/VIVO%209%20TV/index.m3u8
+
+# ===== Noticias (18) =====
+#EXTINF:-1 tvg-name="BAND NEWS TV" group-title="Noticias",BAND NEWS
+https://live.lixe.net/hls/g2/BAND%20NEWS%20TV/index.m3u8
+#EXTINF:-1 tvg-name="BAND NEWS UHD TV" group-title="Noticias",BAND NEWS (UHD)
+https://live.lixe.net/hls/g1/BAND%20NEWS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="BAND NEWS+ TV" group-title="Noticias",BAND NEWS+
+https://live.lixe.net/hls/g2/BAND%20NEWS%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="BBC HD TV" group-title="Noticias",BBC (HD)
+https://live.lixe.net/hls/g3/BBC%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="BLOOMBERG TV" group-title="Noticias",BLOOMBERG
+https://live.lixe.net/hls/g2/BLOOMBERG%20TV/index.m3u8
+#EXTINF:-1 tvg-name="CNN BRASIL HD+ TV" group-title="Noticias",CNN BRASIL (HD+)
+https://live.lixe.net/hls/g7/CNN%20BRASIL%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="CNN BRASIL UHD TV" group-title="Noticias",CNN BRASIL (UHD)
+https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="CNN INTERNATIONAL TV" group-title="Noticias",CNN INTERNATIONAL
+https://live.lixe.net/hls/g3/CNN%20INTERNATIONAL%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO NEWS HD TV" group-title="Noticias",GLOBO NEWS (HD)
+https://live.lixe.net/hls/g1/GLOBO%20NEWS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO NEWS HD+ TV" group-title="Noticias",GLOBO NEWS (HD+)
+https://live.lixe.net/hls/g1/GLOBO%20NEWS%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="GLOBO News UHD TV" group-title="Noticias",GLOBO News (UHD)
+https://live.lixe.net/hls/g4/GLOBO%20News%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Jovem Pan News TV" group-title="Noticias",Jovem Pan News
+https://live.lixe.net/hls/g5/Jovem%20Pan%20News%20TV/index.m3u8
+#EXTINF:-1 tvg-name="NHK TV" group-title="Noticias",NHK
+https://live.lixe.net/hls/g1/NHK%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record News HD TV" group-title="Noticias",Record News (HD)
+https://live.lixe.net/hls/g5/Record%20News%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Record News HD+ TV" group-title="Noticias",Record News (HD+)
+https://live.lixe.net/hls/g5/Record%20News%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT NEWS HD TV" group-title="Noticias",SBT NEWS (HD)
+https://live.lixe.net/hls/g7/SBT%20NEWS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT NEWS HD+ TV" group-title="Noticias",SBT NEWS (HD+)
+https://live.lixe.net/hls/g7/SBT%20NEWS%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SBT NEWS UHD TV" group-title="Noticias",SBT NEWS (UHD)
+https://live.lixe.net/hls/g7/SBT%20NEWS%20UHD%20TV/index.m3u8
+
+# ===== Esportes (55) =====
 #EXTINF:-1 tvg-name="BAND Sports HD TV" group-title="Esportes",BAND Sports (HD)
 https://live.lixe.net/hls/g7/BAND%20Sports%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="BAND Sports HD+ TV" group-title="Esportes",BAND Sports (HD+)
@@ -111,22 +427,48 @@ https://live.lixe.net/hls/g1/PREMIERE%204%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g1/PREMIERE%204%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="PREMIERE 4 UHD TV" group-title="Esportes",PREMIERE 4 (UHD)
 https://live.lixe.net/hls/g1/PREMIERE%204%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="PREMIERE 5 HD TV" group-title="Esportes",PREMIERE 5 (HD)
+https://live.lixe.net/hls/g3/PREMIERE%205%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="PREMIERE 5 HD+ TV" group-title="Esportes",PREMIERE 5 (HD+)
+https://live.lixe.net/hls/g3/PREMIERE%205%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="PREMIERE 5 UHD TV" group-title="Esportes",PREMIERE 5 (UHD)
 https://live.lixe.net/hls/g1/PREMIERE%205%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="PREMIERE 6 HD TV" group-title="Esportes",PREMIERE 6 (HD)
+https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="PREMIERE 6 HD+ TV" group-title="Esportes",PREMIERE 6 (HD+)
 https://live.lixe.net/hls/g1/PREMIERE%206%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="PREMIERE 6 UHD TV" group-title="Esportes",PREMIERE 6 (UHD)
+https://live.lixe.net/hls/g3/PREMIERE%206%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="PREMIERE 7 TV" group-title="Esportes",PREMIERE 7
+https://live.lixe.net/hls/g7/PREMIERE%207%20TV/index.m3u8
 #EXTINF:-1 tvg-name="PREMIERE 8 TV" group-title="Esportes",PREMIERE 8
 https://live.lixe.net/hls/g1/PREMIERE%208%20TV/index.m3u8
 #EXTINF:-1 tvg-name="PREMIERE CLUBES 1 HD TV" group-title="Esportes",PREMIERE CLUBES 1 (HD)
 https://live.lixe.net/hls/g1/PREMIERE%20CLUBES%201%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="PREMIERE CLUBES 1 HD+ TV" group-title="Esportes",PREMIERE CLUBES 1 (HD+)
 https://live.lixe.net/hls/g1/PREMIERE%20CLUBES%201%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="PREMIERE CLUBES 1 UHD TV" group-title="Esportes",PREMIERE CLUBES 1 (UHD)
+https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="SporTV 4K TV" group-title="Esportes",SporTV 4K
 https://live.lixe.net/hls/g2/SporTV%204K%20TV/index.m3u8
 #EXTINF:-1 tvg-name="SporTV HD TV" group-title="Esportes",SporTV (HD)
 https://live.lixe.net/hls/g2/SporTV%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="SporTV HD+ TV" group-title="Esportes",SporTV (HD+)
 https://live.lixe.net/hls/g2/SporTV%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SporTV UHD TV" group-title="Esportes",SporTV (UHD)
+https://live.lixe.net/hls/g3/SporTV%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 1 TV" group-title="Esportes",Sport TV 1
+https://live.lixe.net/hls/g3/Sport%20TV%201%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 2 TV" group-title="Esportes",Sport TV 2
+https://live.lixe.net/hls/g3/Sport%20TV%202%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 3 TV" group-title="Esportes",Sport TV 3
+https://live.lixe.net/hls/g3/Sport%20TV%203%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 4 TV" group-title="Esportes",Sport TV 4
+https://live.lixe.net/hls/g3/Sport%20TV%204%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 5 TV" group-title="Esportes",Sport TV 5
+https://live.lixe.net/hls/g3/Sport%20TV%205%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 6 TV" group-title="Esportes",Sport TV 6
+https://live.lixe.net/hls/g3/Sport%20TV%206%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Sport TV+ TV" group-title="Esportes",Sport TV+
 https://live.lixe.net/hls/g8/Sport%20TV%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Sportynet TV" group-title="Esportes",Sportynet
@@ -144,7 +486,7 @@ https://live.lixe.net/hls/g3/UFC%20Fight%20Pass%202%20TV/index.m3u8
 #EXTINF:-1 tvg-name="UFC Fight Pass TV" group-title="Esportes",UFC Fight Pass
 https://live.lixe.net/hls/g3/UFC%20Fight%20Pass%20TV/index.m3u8
 
-# ===== Filmes e Series (83) =====
+# ===== Filmes e Series (91) =====
 #EXTINF:-1 tvg-name="AMC HD TV" group-title="Filmes e Series",AMC (HD)
 https://live.lixe.net/hls/g7/AMC%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="AXN HD TV" group-title="Filmes e Series",AXN (HD)
@@ -235,6 +577,18 @@ https://live.lixe.net/hls/g4/MEGAPIX%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g4/MEGAPIX%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="MEGAPIX UHD TV" group-title="Filmes e Series",MEGAPIX (UHD)
 https://live.lixe.net/hls/g4/MEGAPIX%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Prime Box Brazil HD TV" group-title="Filmes e Series",Prime Box Brazil (HD)
+https://live.lixe.net/hls/g3/Prime%20Box%20Brazil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SONY HD TV" group-title="Filmes e Series",SONY (HD)
+https://live.lixe.net/hls/g3/SONY%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SONY HD+ TV" group-title="Filmes e Series",SONY (HD+)
+https://live.lixe.net/hls/g3/SONY%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SPACE HD TV" group-title="Filmes e Series",SPACE (HD)
+https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SPACE HD+ TV" group-title="Filmes e Series",SPACE (HD+)
+https://live.lixe.net/hls/g3/SPACE%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="SPACE UHD TV" group-title="Filmes e Series",SPACE (UHD)
+https://live.lixe.net/hls/g3/SPACE%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="STUDIO UNIVERSAL HD TV" group-title="Filmes e Series",STUDIO UNIVERSAL (HD)
 https://live.lixe.net/hls/g2/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TCM TV" group-title="Filmes e Series",TCM
@@ -255,10 +609,14 @@ https://live.lixe.net/hls/g8/TNT%20SERIES%20HD%2B%20TV/index.m3u8
 https://live.lixe.net/hls/g8/TNT%20SERIES%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TNT UHD TV" group-title="Filmes e Series",TNT (UHD)
 https://live.lixe.net/hls/g5/TNT%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV CINE ACTION TV" group-title="Filmes e Series",TV CINE ACTION
+https://live.lixe.net/hls/g3/TV%20CINE%20ACTION%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TV Cine EDITION TV" group-title="Filmes e Series",TV Cine EDITION
 https://live.lixe.net/hls/g7/TV%20Cine%20EDITION%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TV Cine EMOTION TV" group-title="Filmes e Series",TV Cine EMOTION
 https://live.lixe.net/hls/g6/TV%20Cine%20EMOTION%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Cine top TV" group-title="Filmes e Series",TV Cine top
+https://live.lixe.net/hls/g3/TV%20Cine%20top%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Telecine Action HD TV" group-title="Filmes e Series",Telecine Action (HD)
 https://live.lixe.net/hls/g3/Telecine%20Action%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Telecine Action HD+ TV" group-title="Filmes e Series",Telecine Action (HD+)
@@ -312,124 +670,6 @@ https://live.lixe.net/hls/g3/Warner%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Woohoo TV" group-title="Filmes e Series",Woohoo
 https://live.lixe.net/hls/g6/Woohoo%20TV/index.m3u8
 
-# ===== Globo (58) =====
-#EXTINF:-1 tvg-name="EPTV Campinas TV" group-title="Globo",EPTV Campinas
-https://live.lixe.net/hls/g8/EPTV%20Campinas%20TV/index.m3u8
-#EXTINF:-1 tvg-name="EPTV Central TV" group-title="Globo",EPTV Central
-https://live.lixe.net/hls/g8/EPTV%20Central%20TV/index.m3u8
-#EXTINF:-1 tvg-name="EPTV Ribeirao TV" group-title="Globo",EPTV Ribeirao
-https://live.lixe.net/hls/g8/EPTV%20Ribeirao%20TV/index.m3u8
-#EXTINF:-1 tvg-name="EPTV Sul de Minas TV" group-title="Globo",EPTV Sul de Minas
-https://live.lixe.net/hls/g8/EPTV%20Sul%20de%20Minas%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO Brasilia TV" group-title="Globo",GLOBO Brasilia
-https://live.lixe.net/hls/g4/GLOBO%20Brasilia%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO EPTV HD CAMPINAS TV" group-title="Globo",GLOBO EPTV HD CAMPINAS
-https://live.lixe.net/hls/g4/GLOBO%20EPTV%20HD%20CAMPINAS%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO MINAS HD TV" group-title="Globo",GLOBO MINAS (HD)
-https://live.lixe.net/hls/g1/GLOBO%20MINAS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO MINAS HD+ TV" group-title="Globo",GLOBO MINAS (HD+)
-https://live.lixe.net/hls/g1/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO MINAS UHD TV" group-title="Globo",GLOBO MINAS (UHD)
-https://live.lixe.net/hls/g4/GLOBO%20MINAS%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO NATAL HD TV" group-title="Globo",GLOBO NATAL (HD)
-https://live.lixe.net/hls/g4/GLOBO%20NATAL%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO Nordeste TV" group-title="Globo",GLOBO Nordeste
-https://live.lixe.net/hls/g4/GLOBO%20Nordeste%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO PR HD TV" group-title="Globo",GLOBO PR (HD)
-https://live.lixe.net/hls/g3/GLOBO%20PR%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO RECIFE TV" group-title="Globo",GLOBO RECIFE
-https://live.lixe.net/hls/g1/GLOBO%20RECIFE%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO RJ HD TV" group-title="Globo",GLOBO RJ (HD)
-https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO RJ HD+ TV" group-title="Globo",GLOBO RJ (HD+)
-https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO RJ UHD TV" group-title="Globo",GLOBO RJ (UHD)
-https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO RS HD TV" group-title="Globo",GLOBO RS (HD)
-https://live.lixe.net/hls/g3/GLOBO%20RS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO SP HD TV" group-title="Globo",GLOBO SP (HD)
-https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO SP HD+ TV" group-title="Globo",GLOBO SP (HD+)
-https://live.lixe.net/hls/g7/GLOBO%20SP%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO SP UHD TV" group-title="Globo",GLOBO SP (UHD)
-https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO TV ANHANGUERA GOIANIA HD TV" group-title="Globo",GLOBO TV ANHANGUERA GOIANIA (HD)
-https://live.lixe.net/hls/g3/GLOBO%20TV%20ANHANGUERA%20GOIANIA%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo EPTV Varginha TV" group-title="Globo",Globo EPTV Varginha
-https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo Rede Amazônica Manaus TV" group-title="Globo",Globo Rede Amazônica Manaus
-https://live.lixe.net/hls/g7/Globo%20Rede%20Amaz%C3%B4nica%20Manaus%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo Sorocaba TV" group-title="Globo",Globo Sorocaba
-https://live.lixe.net/hls/g5/Globo%20Sorocaba%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo TV Gazeta Vitoria TV" group-title="Globo",Globo TV Gazeta Vitoria
-https://live.lixe.net/hls/g7/Globo%20TV%20Gazeta%20Vitoria%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo TV Oeste TV" group-title="Globo",Globo TV Oeste
-https://live.lixe.net/hls/g4/Globo%20TV%20Oeste%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo TV TRIBUNA SANTOS TV" group-title="Globo",Globo TV TRIBUNA SANTOS
-https://live.lixe.net/hls/g2/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globo TV Verdes Mares Fortaleza HD TV" group-title="Globo",Globo TV Verdes Mares Fortaleza (HD)
-https://live.lixe.net/hls/g5/Globo%20TV%20Verdes%20Mares%20Fortaleza%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="INTERTV COSTA BRANCA TV" group-title="Globo",INTERTV COSTA BRANCA
-https://live.lixe.net/hls/g4/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Inter TV Alto Litoral TV" group-title="Globo",Inter TV Alto Litoral
-https://live.lixe.net/hls/g4/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8
-#EXTINF:-1 tvg-name="InterTV Cabugi TV" group-title="Globo",InterTV Cabugi
-https://live.lixe.net/hls/g4/InterTV%20Cabugi%20TV/index.m3u8
-#EXTINF:-1 tvg-name="InterTV Serra Mar TV" group-title="Globo",InterTV Serra Mar
-https://live.lixe.net/hls/g5/InterTV%20Serra%20Mar%20TV/index.m3u8
-#EXTINF:-1 tvg-name="InterTv Grande Minas TV" group-title="Globo",InterTv Grande Minas
-https://live.lixe.net/hls/g4/InterTv%20Grande%20Minas%20TV/index.m3u8
-#EXTINF:-1 tvg-name="NSC TV Chapeco TV" group-title="Globo",NSC TV Chapeco
-https://live.lixe.net/hls/g1/NSC%20TV%20Chapeco%20TV/index.m3u8
-#EXTINF:-1 tvg-name="NSC TV FLORIANOPOLIS HD TV" group-title="Globo",NSC TV FLORIANOPOLIS (HD)
-https://live.lixe.net/hls/g4/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="NSC TV TV" group-title="Globo",NSC TV
-https://live.lixe.net/hls/g1/NSC%20TV%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RBS HD TV" group-title="Globo",RBS (HD)
-https://live.lixe.net/hls/g2/RBS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RPC Curitiba HD TV" group-title="Globo",RPC Curitiba (HD)
-https://live.lixe.net/hls/g2/RPC%20Curitiba%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RPC Curitiba HD+ TV" group-title="Globo",RPC Curitiba (HD+)
-https://live.lixe.net/hls/g2/RPC%20Curitiba%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RPC Curitiba UHD TV" group-title="Globo",RPC Curitiba (UHD)
-https://live.lixe.net/hls/g7/RPC%20Curitiba%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RPC Foz do Iguaçu TV" group-title="Globo",RPC Foz do Iguaçu
-https://live.lixe.net/hls/g8/RPC%20Foz%20do%20Igua%C3%A7u%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RPC Ponta Grossa TV" group-title="Globo",RPC Ponta Grossa
-https://live.lixe.net/hls/g8/RPC%20Ponta%20Grossa%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Asa Branca de Alagoas TV" group-title="Globo",TV Asa Branca de Alagoas
-https://live.lixe.net/hls/g8/TV%20Asa%20Branca%20de%20Alagoas%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV BAHIA HD TV" group-title="Globo",TV BAHIA (HD)
-https://live.lixe.net/hls/g8/TV%20BAHIA%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV CENTRO AMERICA CUIABA TV" group-title="Globo",TV CENTRO AMERICA CUIABA
-https://live.lixe.net/hls/g7/TV%20CENTRO%20AMERICA%20CUIABA%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Diario HD TV" group-title="Globo",TV Diario (HD)
-https://live.lixe.net/hls/g6/TV%20Diario%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Diario HD+ TV" group-title="Globo",TV Diario (HD+)
-https://live.lixe.net/hls/g8/TV%20Diario%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV GLOBO PERNAMBUCO HD TV" group-title="Globo",TV GLOBO PERNAMBUCO (HD)
-https://live.lixe.net/hls/g5/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Liberal Belem TV" group-title="Globo",TV Liberal Belem
-https://live.lixe.net/hls/g6/TV%20Liberal%20Belem%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV MORENA CAMPO GRANDE TV" group-title="Globo",TV MORENA CAMPO GRANDE
-https://live.lixe.net/hls/g6/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Morena TV" group-title="Globo",TV Morena
-https://live.lixe.net/hls/g6/TV%20Morena%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV PONTA NEGRA HD TV" group-title="Globo",TV PONTA NEGRA (HD)
-https://live.lixe.net/hls/g5/TV%20PONTA%20NEGRA%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV SERRA DOURADA HD TV" group-title="Globo",TV SERRA DOURADA (HD)
-https://live.lixe.net/hls/g3/TV%20SERRA%20DOURADA%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV SUDOESTE TV" group-title="Globo",TV SUDOESTE
-https://live.lixe.net/hls/g3/TV%20SUDOESTE%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Sergipe TV" group-title="Globo",TV Sergipe
-https://live.lixe.net/hls/g3/TV%20Sergipe%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV TEM BAURU TV" group-title="Globo",TV TEM BAURU
-https://live.lixe.net/hls/g3/TV%20TEM%20BAURU%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV VANGUARDA TV" group-title="Globo",TV VANGUARDA
-https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Verdes Mares TV" group-title="Globo",TV Verdes Mares
-https://live.lixe.net/hls/g3/TV%20Verdes%20Mares%20TV/index.m3u8
-
 # ===== Infantil (18) =====
 #EXTINF:-1 tvg-name="ANIME TV TV" group-title="Infantil",ANIME TV
 https://live.lixe.net/hls/g8/ANIME%20TV%20TV/index.m3u8
@@ -468,235 +708,7 @@ https://live.lixe.net/hls/g2/Ra%20Tim%20Bum%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Tooncast TV" group-title="Infantil",Tooncast
 https://live.lixe.net/hls/g7/Tooncast%20TV/index.m3u8
 
-# ===== Noticias (18) =====
-#EXTINF:-1 tvg-name="BAND NEWS TV" group-title="Noticias",BAND NEWS
-https://live.lixe.net/hls/g2/BAND%20NEWS%20TV/index.m3u8
-#EXTINF:-1 tvg-name="BAND NEWS UHD TV" group-title="Noticias",BAND NEWS (UHD)
-https://live.lixe.net/hls/g1/BAND%20NEWS%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="BAND NEWS+ TV" group-title="Noticias",BAND NEWS+
-https://live.lixe.net/hls/g2/BAND%20NEWS%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="BBC HD TV" group-title="Noticias",BBC (HD)
-https://live.lixe.net/hls/g3/BBC%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="BLOOMBERG TV" group-title="Noticias",BLOOMBERG
-https://live.lixe.net/hls/g2/BLOOMBERG%20TV/index.m3u8
-#EXTINF:-1 tvg-name="CNN BRASIL HD+ TV" group-title="Noticias",CNN BRASIL (HD+)
-https://live.lixe.net/hls/g7/CNN%20BRASIL%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="CNN BRASIL UHD TV" group-title="Noticias",CNN BRASIL (UHD)
-https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="CNN INTERNATIONAL TV" group-title="Noticias",CNN INTERNATIONAL
-https://live.lixe.net/hls/g3/CNN%20INTERNATIONAL%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO NEWS HD TV" group-title="Noticias",GLOBO NEWS (HD)
-https://live.lixe.net/hls/g1/GLOBO%20NEWS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO NEWS HD+ TV" group-title="Noticias",GLOBO NEWS (HD+)
-https://live.lixe.net/hls/g1/GLOBO%20NEWS%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="GLOBO News UHD TV" group-title="Noticias",GLOBO News (UHD)
-https://live.lixe.net/hls/g4/GLOBO%20News%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Jovem Pan News TV" group-title="Noticias",Jovem Pan News
-https://live.lixe.net/hls/g5/Jovem%20Pan%20News%20TV/index.m3u8
-#EXTINF:-1 tvg-name="NHK TV" group-title="Noticias",NHK
-https://live.lixe.net/hls/g1/NHK%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record News HD TV" group-title="Noticias",Record News (HD)
-https://live.lixe.net/hls/g5/Record%20News%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record News HD+ TV" group-title="Noticias",Record News (HD+)
-https://live.lixe.net/hls/g5/Record%20News%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT NEWS HD TV" group-title="Noticias",SBT NEWS (HD)
-https://live.lixe.net/hls/g7/SBT%20NEWS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT NEWS HD+ TV" group-title="Noticias",SBT NEWS (HD+)
-https://live.lixe.net/hls/g7/SBT%20NEWS%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT NEWS UHD TV" group-title="Noticias",SBT NEWS (UHD)
-https://live.lixe.net/hls/g7/SBT%20NEWS%20UHD%20TV/index.m3u8
-
-# ===== Plataformas e Streaming (13) =====
-#EXTINF:-1 tvg-name="Amazon Prime Video 2 TV" group-title="Plataformas e Streaming",Amazon Prime Video 2
-https://live.lixe.net/hls/g7/Amazon%20Prime%20Video%202%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Amazon Prime Video 4 TV" group-title="Plataformas e Streaming",Amazon Prime Video 4
-https://live.lixe.net/hls/g7/Amazon%20Prime%20Video%204%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Amazon Prime Video TV" group-title="Plataformas e Streaming",Amazon Prime Video
-https://live.lixe.net/hls/g1/Amazon%20Prime%20Video%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Apple TV+ TV" group-title="Plataformas e Streaming",Apple TV+
-https://live.lixe.net/hls/g8/Apple%20TV%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globoplay Novelas HD TV" group-title="Plataformas e Streaming",Globoplay Novelas (HD)
-https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globoplay Novelas HD+ TV" group-title="Plataformas e Streaming",Globoplay Novelas (HD+)
-https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Globoplay Novelas UHD TV" group-title="Plataformas e Streaming",Globoplay Novelas (UHD)
-https://live.lixe.net/hls/g1/Globoplay%20Novelas%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="HBO MAX 2 HD TV" group-title="Plataformas e Streaming",HBO MAX 2 (HD)
-https://live.lixe.net/hls/g5/HBO%20MAX%202%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="HBO MAX 3 HD TV" group-title="Plataformas e Streaming",HBO MAX 3 (HD)
-https://live.lixe.net/hls/g5/HBO%20MAX%203%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="HBO MAX 4 HD TV" group-title="Plataformas e Streaming",HBO MAX 4 (HD)
-https://live.lixe.net/hls/g5/HBO%20MAX%204%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="HBO MAX 5 HD TV" group-title="Plataformas e Streaming",HBO MAX 5 (HD)
-https://live.lixe.net/hls/g1/HBO%20MAX%205%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="HBO MAX HD TV" group-title="Plataformas e Streaming",HBO MAX (HD)
-https://live.lixe.net/hls/g4/HBO%20MAX%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="NETFLIX Eventos 2026 TV" group-title="Plataformas e Streaming",NETFLIX Eventos 2026
-https://live.lixe.net/hls/g1/NETFLIX%20Eventos%202026%20TV/index.m3u8
-
-# ===== Record (18) =====
-#EXTINF:-1 tvg-name="RECORD BAHIA TV" group-title="Record",RECORD BAHIA
-https://live.lixe.net/hls/g1/RECORD%20BAHIA%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RECORD BH TV" group-title="Record",RECORD BH
-https://live.lixe.net/hls/g2/RECORD%20BH%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RECORD MANAUS TV" group-title="Record",RECORD MANAUS
-https://live.lixe.net/hls/g5/RECORD%20MANAUS%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RECORD NACIONAL TV" group-title="Record",RECORD NACIONAL
-https://live.lixe.net/hls/g5/RECORD%20NACIONAL%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RECORD TV RIC HD TV" group-title="Record",RECORD TV RIC (HD)
-https://live.lixe.net/hls/g2/RECORD%20TV%20RIC%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RECORD TV RIC UHD TV" group-title="Record",RECORD TV RIC (UHD)
-https://live.lixe.net/hls/g2/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record HD TV" group-title="Record",Record (HD)
-https://live.lixe.net/hls/g5/Record%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record HD+ TV" group-title="Record",Record (HD+)
-https://live.lixe.net/hls/g5/Record%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record Litoral e Vale TV" group-title="Record",Record Litoral e Vale
-https://live.lixe.net/hls/g5/Record%20Litoral%20e%20Vale%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record TV Atalaia TV" group-title="Record",Record TV Atalaia
-https://live.lixe.net/hls/g5/Record%20TV%20Atalaia%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record TV Cidade Fortaleza HD TV" group-title="Record",Record TV Cidade Fortaleza (HD)
-https://live.lixe.net/hls/g5/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record TV ITAPOAN TV" group-title="Record",Record TV ITAPOAN
-https://live.lixe.net/hls/g2/Record%20TV%20ITAPOAN%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record TV RIO TV" group-title="Record",Record TV RIO
-https://live.lixe.net/hls/g2/Record%20TV%20RIO%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record TV RS TV" group-title="Record",Record TV RS
-https://live.lixe.net/hls/g1/Record%20TV%20RS%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record TV SP TV" group-title="Record",Record TV SP
-https://live.lixe.net/hls/g5/Record%20TV%20SP%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Record UHD TV" group-title="Record",Record (UHD)
-https://live.lixe.net/hls/g5/Record%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Record Minas TV" group-title="Record",TV Record Minas
-https://live.lixe.net/hls/g7/TV%20Record%20Minas%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV TROPICAL HD TV" group-title="Record",TV TROPICAL (HD)
-https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8
-
-# ===== Redes (12) =====
-#EXTINF:-1 tvg-name="REDE AMAZONICA RIO BRANCO TV" group-title="Redes",REDE AMAZONICA RIO BRANCO
-https://live.lixe.net/hls/g5/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
-#EXTINF:-1 tvg-name="REDE FAMILIA TV" group-title="Redes",REDE FAMILIA
-https://live.lixe.net/hls/g5/REDE%20FAMILIA%20TV/index.m3u8
-#EXTINF:-1 tvg-name="REDE MINAS TV" group-title="Redes",REDE MINAS
-https://live.lixe.net/hls/g5/REDE%20MINAS%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede Amazônica Porto Velho TV" group-title="Redes",Rede Amazônica Porto Velho
-https://live.lixe.net/hls/g5/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede Brasil HD TV" group-title="Redes",Rede Brasil (HD)
-https://live.lixe.net/hls/g5/Rede%20Brasil%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede Super TV" group-title="Redes",Rede Super
-https://live.lixe.net/hls/g5/Rede%20Super%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede TV! HD TV" group-title="Redes",Rede TV! (HD)
-https://live.lixe.net/hls/g2/Rede%20TV%21%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede TV! HD+ TV" group-title="Redes",Rede TV! (HD+)
-https://live.lixe.net/hls/g2/Rede%20TV%21%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede TV! UHD TV" group-title="Redes",Rede TV! (UHD)
-https://live.lixe.net/hls/g5/Rede%20TV%21%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede Vida HD TV" group-title="Redes",Rede Vida (HD)
-https://live.lixe.net/hls/g1/Rede%20Vida%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Rede Vida HD+ TV" group-title="Redes",Rede Vida (HD+)
-https://live.lixe.net/hls/g1/Rede%20Vida%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Rede Gospel TV" group-title="Redes",TV Rede Gospel
-https://live.lixe.net/hls/g5/TV%20Rede%20Gospel%20TV/index.m3u8
-
-# ===== SBT (14) =====
-#EXTINF:-1 tvg-name="SBT BELEM TV" group-title="SBT",SBT BELEM
-https://live.lixe.net/hls/g8/SBT%20BELEM%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT Brasilia HD TV" group-title="SBT",SBT Brasilia (HD)
-https://live.lixe.net/hls/g8/SBT%20Brasilia%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT Campinas TV" group-title="SBT",SBT Campinas
-https://live.lixe.net/hls/g8/SBT%20Campinas%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT HD TV" group-title="SBT",SBT (HD)
-https://live.lixe.net/hls/g8/SBT%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT HD+ TV" group-title="SBT",SBT (HD+)
-https://live.lixe.net/hls/g8/SBT%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT Interior TV" group-title="SBT",SBT Interior
-https://live.lixe.net/hls/g8/SBT%20Interior%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT Nordeste TV" group-title="SBT",SBT Nordeste
-https://live.lixe.net/hls/g7/SBT%20Nordeste%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT Ponta Verde TV" group-title="SBT",SBT Ponta Verde
-https://live.lixe.net/hls/g3/SBT%20Ponta%20Verde%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT RJ TV" group-title="SBT",SBT RJ
-https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT RS TV" group-title="SBT",SBT RS
-https://live.lixe.net/hls/g3/SBT%20RS%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT TV Alterosa Leste TV" group-title="SBT",SBT TV Alterosa Leste
-https://live.lixe.net/hls/g3/SBT%20TV%20Alterosa%20Leste%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT TV NORTE TV" group-title="SBT",SBT TV NORTE
-https://live.lixe.net/hls/g7/SBT%20TV%20NORTE%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SBT UHD TV" group-title="SBT",SBT (UHD)
-https://live.lixe.net/hls/g7/SBT%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV JANGADEIRO HD TV" group-title="SBT",TV JANGADEIRO (HD)
-https://live.lixe.net/hls/g7/TV%20JANGADEIRO%20HD%20TV/index.m3u8
-
-# ===== TV Aberta / Regional (33) =====
-#EXTINF:-1 tvg-name="A&E TV" group-title="TV Aberta / Regional",A&E
-https://live.lixe.net/hls/g2/A%26E%20TV/index.m3u8
-#EXTINF:-1 tvg-name="A&E+ TV" group-title="TV Aberta / Regional",A&E+
-https://live.lixe.net/hls/g4/A%26E%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Arte 1 HD TV" group-title="TV Aberta / Regional",Arte 1 (HD)
-https://live.lixe.net/hls/g8/Arte%201%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Benfica TV PT TV" group-title="TV Aberta / Regional",Benfica TV PT
-https://live.lixe.net/hls/g3/Benfica%20TV%20PT%20TV/index.m3u8
-#EXTINF:-1 tvg-name="CNBC Brasil HD TV" group-title="TV Aberta / Regional",CNBC Brasil (HD)
-https://live.lixe.net/hls/g3/CNBC%20Brasil%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="CNBC Brasil UHD TV" group-title="TV Aberta / Regional",CNBC Brasil (UHD)
-https://live.lixe.net/hls/g8/CNBC%20Brasil%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Canal Educacao TV" group-title="TV Aberta / Regional",Canal Educacao
-https://live.lixe.net/hls/g3/Canal%20Educacao%20TV/index.m3u8
-#EXTINF:-1 tvg-name="CazeTV 2 TV" group-title="TV Aberta / Regional",CazeTV 2
-https://live.lixe.net/hls/g3/CazeTV%202%20TV/index.m3u8
-#EXTINF:-1 tvg-name="CazeTV 3 TV" group-title="TV Aberta / Regional",CazeTV 3
-https://live.lixe.net/hls/g3/CazeTV%203%20TV/index.m3u8
-#EXTINF:-1 tvg-name="DOG HD TV" group-title="TV Aberta / Regional",DOG (HD)
-https://live.lixe.net/hls/g1/DOG%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="E! TV" group-title="TV Aberta / Regional",E!
-https://live.lixe.net/hls/g2/E%21%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Esports HD TV" group-title="TV Aberta / Regional",Esports (HD)
-https://live.lixe.net/hls/g2/Esports%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="IMPD TV TV" group-title="TV Aberta / Regional",IMPD TV
-https://live.lixe.net/hls/g4/IMPD%20TV%20TV/index.m3u8
-#EXTINF:-1 tvg-name="LIFE TIME TV" group-title="TV Aberta / Regional",LIFE TIME
-https://live.lixe.net/hls/g5/LIFE%20TIME%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Paramount+ 1 TV" group-title="TV Aberta / Regional",Paramount+ 1
-https://live.lixe.net/hls/g1/Paramount%2B%201%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Paramount+ 2 TV" group-title="TV Aberta / Regional",Paramount+ 2
-https://live.lixe.net/hls/g1/Paramount%2B%202%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Paramount+ 3 TV" group-title="TV Aberta / Regional",Paramount+ 3
-https://live.lixe.net/hls/g4/Paramount%2B%203%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Paramount+ 4 TV" group-title="TV Aberta / Regional",Paramount+ 4
-https://live.lixe.net/hls/g1/Paramount%2B%204%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Paramount+ 5 TV" group-title="TV Aberta / Regional",Paramount+ 5
-https://live.lixe.net/hls/g1/Paramount%2B%205%20TV/index.m3u8
-#EXTINF:-1 tvg-name="Porto Canal PT TV" group-title="TV Aberta / Regional",Porto Canal PT
-https://live.lixe.net/hls/g1/Porto%20Canal%20PT%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RBI TV" group-title="TV Aberta / Regional",RBI
-https://live.lixe.net/hls/g2/RBI%20TV/index.m3u8
-#EXTINF:-1 tvg-name="RTP 1 PT TV" group-title="TV Aberta / Regional",RTP 1 PT
-https://live.lixe.net/hls/g8/RTP%201%20PT%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SporTV2 HD TV" group-title="TV Aberta / Regional",SporTV2 (HD)
-https://live.lixe.net/hls/g7/SporTV2%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SporTV2 HD+ TV" group-title="TV Aberta / Regional",SporTV2 (HD+)
-https://live.lixe.net/hls/g7/SporTV2%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SporTV2 UHD TV" group-title="TV Aberta / Regional",SporTV2 (UHD)
-https://live.lixe.net/hls/g7/SporTV2%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SporTV3 HD+ TV" group-title="TV Aberta / Regional",SporTV3 (HD+)
-https://live.lixe.net/hls/g5/SporTV3%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SporTV3 TV" group-title="TV Aberta / Regional",SporTV3
-https://live.lixe.net/hls/g5/SporTV3%20TV/index.m3u8
-#EXTINF:-1 tvg-name="SporTV3 UHD TV" group-title="TV Aberta / Regional",SporTV3 (UHD)
-https://live.lixe.net/hls/g2/SporTV3%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Climatempo TV" group-title="TV Aberta / Regional",TV Climatempo
-https://live.lixe.net/hls/g8/TV%20Climatempo%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV EVANGELIZAR TV" group-title="TV Aberta / Regional",TV EVANGELIZAR
-https://live.lixe.net/hls/g7/TV%20EVANGELIZAR%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TV Guararapes HD TV" group-title="TV Aberta / Regional",TV Guararapes (HD)
-https://live.lixe.net/hls/g7/TV%20Guararapes%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-name="TVI PT TV" group-title="TV Aberta / Regional",TVI PT
-https://live.lixe.net/hls/g7/TVI%20PT%20TV/index.m3u8
-#EXTINF:-1 tvg-name="VIVO 9 TV" group-title="TV Aberta / Regional",VIVO 9
-https://live.lixe.net/hls/g7/VIVO%209%20TV/index.m3u8
-
-# ===== Variedades / Documentarios (65) =====
+# ===== Variedades / Documentarios (71) =====
 #EXTINF:-1 tvg-name="Agro HD TV" group-title="Variedades / Documentarios",Agro (HD)
 https://live.lixe.net/hls/g7/Agro%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="AgroMais TV" group-title="Variedades / Documentarios",AgroMais
@@ -797,6 +809,8 @@ https://live.lixe.net/hls/g1/OFF%20HD%2B%20TV/index.m3u8
 https://live.lixe.net/hls/g1/Play%20TV%20TV/index.m3u8
 #EXTINF:-1 tvg-name="RIT TV" group-title="Variedades / Documentarios",RIT
 https://live.lixe.net/hls/g4/RIT%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Rai italia TV" group-title="Variedades / Documentarios",Rai italia
+https://live.lixe.net/hls/g3/Rai%20italia%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Sabor & Arte TV" group-title="Variedades / Documentarios",Sabor & Arte
 https://live.lixe.net/hls/g8/Sabor%20%26%20Arte%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TLC HD TV" group-title="Variedades / Documentarios",TLC (HD)
@@ -805,6 +819,8 @@ https://live.lixe.net/hls/g7/TLC%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TLC UHD TV" group-title="Variedades / Documentarios",TLC (UHD)
 https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Aparecida HD TV" group-title="Variedades / Documentarios",TV Aparecida (HD)
+https://live.lixe.net/hls/g3/TV%20Aparecida%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TV CAMARA TV" group-title="Variedades / Documentarios",TV CAMARA
 https://live.lixe.net/hls/g8/TV%20CAMARA%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TV CARIOCA.NET TV" group-title="Variedades / Documentarios",TV CARIOCA.NET
@@ -817,6 +833,10 @@ https://live.lixe.net/hls/g5/TV%20Justica%20TV/index.m3u8
 https://live.lixe.net/hls/g7/TV%20Pai%20Eterno%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TV Senado TV" group-title="Variedades / Documentarios",TV Senado
 https://live.lixe.net/hls/g3/TV%20Senado%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV brasil 2 TV" group-title="Variedades / Documentarios",TV brasil 2
+https://live.lixe.net/hls/g3/TV%20brasil%202%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TV5 monde TV" group-title="Variedades / Documentarios",TV5 monde
+https://live.lixe.net/hls/g3/TV5%20monde%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TVE Bahia HD TV" group-title="Variedades / Documentarios",TVE Bahia (HD)
 https://live.lixe.net/hls/g6/TVE%20Bahia%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TVE Bahia Mob" group-title="Variedades / Documentarios",TVE Bahia Mob
@@ -825,8 +845,80 @@ https://live.lixe.net/hls/g8/TVE%20Bahia%20Mob/index.m3u8
 https://live.lixe.net/hls/g6/TVE%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Terra Viva TV" group-title="Variedades / Documentarios",Terra Viva
 https://live.lixe.net/hls/g8/Terra%20Viva%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Travel Box Brazil HD TV" group-title="Variedades / Documentarios",Travel Box Brazil (HD)
+https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Travel Box Brazil HD+ TV" group-title="Variedades / Documentarios",Travel Box Brazil (HD+)
+https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Tv Clube Web TV" group-title="Variedades / Documentarios",Tv Clube Web
 https://live.lixe.net/hls/g7/Tv%20Clube%20Web%20TV/index.m3u8
+
+# ===== Plataformas e Streaming (14) =====
+#EXTINF:-1 tvg-name="Amazon Prime Video 2 TV" group-title="Plataformas e Streaming",Amazon Prime Video 2
+https://live.lixe.net/hls/g7/Amazon%20Prime%20Video%202%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Amazon Prime Video 3 TV" group-title="Plataformas e Streaming",Amazon Prime Video 3
+https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%203%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Amazon Prime Video 4 TV" group-title="Plataformas e Streaming",Amazon Prime Video 4
+https://live.lixe.net/hls/g7/Amazon%20Prime%20Video%204%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Amazon Prime Video TV" group-title="Plataformas e Streaming",Amazon Prime Video
+https://live.lixe.net/hls/g1/Amazon%20Prime%20Video%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Apple TV+ TV" group-title="Plataformas e Streaming",Apple TV+
+https://live.lixe.net/hls/g8/Apple%20TV%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globoplay Novelas HD TV" group-title="Plataformas e Streaming",Globoplay Novelas (HD)
+https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globoplay Novelas HD+ TV" group-title="Plataformas e Streaming",Globoplay Novelas (HD+)
+https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Globoplay Novelas UHD TV" group-title="Plataformas e Streaming",Globoplay Novelas (UHD)
+https://live.lixe.net/hls/g1/Globoplay%20Novelas%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="HBO MAX 2 HD TV" group-title="Plataformas e Streaming",HBO MAX 2 (HD)
+https://live.lixe.net/hls/g5/HBO%20MAX%202%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="HBO MAX 3 HD TV" group-title="Plataformas e Streaming",HBO MAX 3 (HD)
+https://live.lixe.net/hls/g5/HBO%20MAX%203%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="HBO MAX 4 HD TV" group-title="Plataformas e Streaming",HBO MAX 4 (HD)
+https://live.lixe.net/hls/g5/HBO%20MAX%204%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="HBO MAX 5 HD TV" group-title="Plataformas e Streaming",HBO MAX 5 (HD)
+https://live.lixe.net/hls/g1/HBO%20MAX%205%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="HBO MAX HD TV" group-title="Plataformas e Streaming",HBO MAX (HD)
+https://live.lixe.net/hls/g4/HBO%20MAX%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-name="NETFLIX Eventos 2026 TV" group-title="Plataformas e Streaming",NETFLIX Eventos 2026
+https://live.lixe.net/hls/g1/NETFLIX%20Eventos%202026%20TV/index.m3u8
+
+# ===== 24h e Eventos (18) =====
+#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL 1 TV" group-title="24h e Eventos",A FAZENDA 18 SINAL 1
+https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%201%20TV/index.m3u8
+#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL 2 TV" group-title="24h e Eventos",A FAZENDA 18 SINAL 2
+https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%202%20TV/index.m3u8
+#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL 3 TV" group-title="24h e Eventos",A FAZENDA 18 SINAL 3
+https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%203%20TV/index.m3u8
+#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL 4 TV" group-title="24h e Eventos",A FAZENDA 18 SINAL 4
+https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%204%20TV/index.m3u8
+#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL 5 TV" group-title="24h e Eventos",A FAZENDA 18 SINAL 5
+https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%205%20TV/index.m3u8
+#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL 6 TV" group-title="24h e Eventos",A FAZENDA 18 SINAL 6
+https://live.lixe.net/hls/g7/A%20FAZENDA%2018%20SINAL%206%20TV/index.m3u8
+#EXTINF:-1 tvg-name="A FAZENDA 18 SINAL MOSAICO TV" group-title="24h e Eventos",A FAZENDA 18 SINAL MOSAICO
+https://live.lixe.net/hls/g7/A%20FAZENDA%2018%20SINAL%20MOSAICO%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Dragon Ball Super TV" group-title="24h e Eventos",Dragon Ball Super
+https://live.lixe.net/hls/g8/Dragon%20Ball%20Super%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Dragon Ball TV" group-title="24h e Eventos",Dragon Ball
+https://live.lixe.net/hls/g8/Dragon%20Ball%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Dragon Ball Z TV" group-title="24h e Eventos",Dragon Ball Z
+https://live.lixe.net/hls/g8/Dragon%20Ball%20Z%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Game of Thrones TV" group-title="24h e Eventos",Game of Thrones
+https://live.lixe.net/hls/g1/Game%20of%20Thrones%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Harry Potter TV" group-title="24h e Eventos",Harry Potter
+https://live.lixe.net/hls/g4/Harry%20Potter%20TV/index.m3u8
+#EXTINF:-1 tvg-name="TOP MOVIES 2025 TV" group-title="24h e Eventos",TOP MOVIES 2025
+https://live.lixe.net/hls/g8/TOP%20MOVIES%202025%20TV/index.m3u8
+#EXTINF:-1 tvg-name="The Fast and the Furious TV" group-title="24h e Eventos",The Fast and the Furious
+https://live.lixe.net/hls/g7/The%20Fast%20and%20the%20Furious%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Todas as Flores TV" group-title="24h e Eventos",Todas as Flores
+https://live.lixe.net/hls/g7/Todas%20as%20Flores%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Velozes Furiosos TV" group-title="24h e Eventos",Velozes Furiosos
+https://live.lixe.net/hls/g4/Velozes%20Furiosos%20TV/index.m3u8
+#EXTINF:-1 tvg-name="Vikings TV" group-title="24h e Eventos",Vikings
+https://live.lixe.net/hls/g4/Vikings%20TV/index.m3u8
+#EXTINF:-1 tvg-name="WINNERS OF OSCAR TV" group-title="24h e Eventos",WINNERS OF OSCAR
+https://live.lixe.net/hls/g4/WINNERS%20OF%20OSCAR%20TV/index.m3u8
 #EXTINF:-1 tvg-id="espnbrasil.br" tvg-name="ESPN HD+" tvg-logo="https://iili.io/JvcXCIp.png" group-title="Canais | ⚽ ESPN",ESPN HD+
 http://bludx.top:80/Maejuanlima/198721984/2076125.m3u8
 #EXTINF:-1 tvg-id="espnbrasil.br" tvg-name="ESPN HD²" tvg-logo="https://iili.io/JvcXCIp.png" group-title="Canais | ⚽ ESPN",ESPN HD²
